@@ -1,5 +1,5 @@
 import { EarthGlobeIcon } from '@sanity/icons/EarthGlobe'
-import { requiredFieldsMissing } from './requiredFieldsMissing'
+import { requiredFieldsMissing } from './requiredFieldsMissing.js'
 
 export function documentActionProductionReview({ published, resolvePublishedUrl, schema }) {
   if (!published) return null

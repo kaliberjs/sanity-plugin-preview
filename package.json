@@ -18,22 +18,27 @@
   "private": false,
   "license": "MIT",
   "author": "Kaliber Machinery <machinery@kaliber.net>",
+  "type": "module",
   "main": "src/sanityPluginPreview.js",
   "files": [
     "src/**",
-    "sanity.json",
     "LICENCE",
     "package.json",
     "readme.md"
   ],
+  "engines": {
+    "node": ">=22.12"
+  },
+  "dependencies": {
+    "@sanity/icons": "^5.4.1"
+  },
   "devDependencies": {
     "@kaliber/eslint-plugin": "^2.1.2",
     "@kaliber/stylelint-plugin": "^2.1.1"
   },
   "peerDependencies": {
-    "@sanity/icons": "^5.0.0",
     "query-string": "^9.4.1",
-    "react": "^19.2.8",
-    "sanity": "^6.0.0"
+    "react": "^19.2.2",
+    "sanity": "^6.27.0 || ^7.0.0"
   }
 }

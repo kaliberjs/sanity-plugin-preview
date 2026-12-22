@@ -1,6 +1,6 @@
 import { definePlugin } from 'sanity'
-import { documentActionProductionPreview } from './documentActionProductionPreview'
-import { documentActionProductionReview } from './documentActionProductionReview'
+import { documentActionProductionPreview } from './documentActionProductionPreview.js'
+import { documentActionProductionReview } from './documentActionProductionReview.js'
 
 /**
  * @typedef {{

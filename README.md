@@ -10,9 +10,9 @@ Adds (p)review document actions to Sanity:
 > yarn add @kaliber/sanity-plugin-preview
 ```
 
-This package declares its dependencies (`sanity`, `react`, `@sanity/icons`, `query-string`) as peer
-dependencies. pnpm, npm 7+ and Yarn Berry install these automatically; on Yarn Classic you'll need
-to add them to your project yourself.
+This package declares `sanity`, `react` and `query-string` as peer dependencies. pnpm, npm 7+ and
+Yarn Berry install these automatically; on Yarn Classic you'll need to add them to your project
+yourself.
 
 _`config/default.js`_
 
