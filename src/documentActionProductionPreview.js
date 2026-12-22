@@ -1,5 +1,5 @@
 import { EyeOpenIcon } from '@sanity/icons/EyeOpen'
-import { requiredFieldsMissing } from './requiredFieldsMissing'
+import { requiredFieldsMissing } from './requiredFieldsMissing.js'
 
 export function documentActionProductionPreview({ draft, resolvePreviewUrl, schema }) {
   const noDraft = !draft
